@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Miguel Ângelo — developer, Linux enthusiast, and creative builder." />
-    <title>Miguel Ângelo — Developer</title>
+    <meta name="description" content="Miguel Ângelo (clunny), independent developer exploring desktop software, Rust, Linux, and local-first applications." />
+    <title>Miguel Ângelo — Independent Developer</title>
     <link rel="icon" type="image/png" href="assets/miguel-angelo-profile.png" />
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -46,200 +46,280 @@
     </div>
 
     <header class="sticky top-0 z-50 px-4 pt-4 sm:px-6">
-      <nav class="mx-auto flex max-w-6xl items-center justify-between rounded-2xl border border-white/10 bg-zinc-950/70 px-4 py-3 shadow-2xl backdrop-blur-xl sm:px-5" aria-label="Main navigation">
-        <a href="#home" class="group relative block h-9 w-9 overflow-hidden rounded-xl ring-1 ring-white/15 transition hover:scale-105 hover:ring-white/35" aria-label="Miguel Ângelo home"><img src="assets/miguel-angelo-profile.png" alt="Miguel Ângelo" class="h-full w-full object-cover object-center transition duration-300 group-hover:scale-110" /></a>
+      <nav class="mx-auto flex max-w-6xl items-center justify-between rounded-2xl border border-white/10 bg-zinc-950/70 px-4 py-3 shadow-2xl backdrop-blur-xl sm:px-5" aria-label="Main navigation" data-i18n-label="mainNav">
+        <a href="#home" class="group relative grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-xl ring-1 ring-white/15 transition hover:scale-105 hover:ring-white/35" aria-label="Miguel Ângelo home" data-i18n-label="homeLink"><span aria-hidden="true" class="text-xs font-semibold">MÂ</span><img src="assets/miguel-angelo-profile.png" alt="" onerror="this.hidden = true" class="absolute inset-0 h-full w-full object-cover object-center transition duration-300 group-hover:scale-110" /></a>
         <div class="hidden items-center gap-1 rounded-xl border border-white/5 bg-white/[0.025] p-1 lg:flex">
-          <a class="rounded-lg px-3 py-1.5 text-sm text-zinc-400 transition hover:bg-white/5 hover:text-white" href="#projects">Projects</a>
-          <a class="rounded-lg px-3 py-1.5 text-sm text-zinc-400 transition hover:bg-white/5 hover:text-white" href="#stack">Stack</a>
-          <a class="rounded-lg px-3 py-1.5 text-sm text-zinc-400 transition hover:bg-white/5 hover:text-white" href="#about">About</a>
-          <a class="rounded-lg px-3 py-1.5 text-sm text-zinc-400 transition hover:bg-white/5 hover:text-white" href="#contact">Contact</a>
+          <a class="rounded-lg px-3 py-1.5 text-sm text-zinc-400 transition hover:bg-white/5 hover:text-white" href="#projects"><span data-i18n="navProjects">Projects</span></a>
+          <a class="rounded-lg px-3 py-1.5 text-sm text-zinc-400 transition hover:bg-white/5 hover:text-white" href="#stack"><span data-i18n="navStack">Stack</span></a>
+          <a class="rounded-lg px-3 py-1.5 text-sm text-zinc-400 transition hover:bg-white/5 hover:text-white" href="#about"><span data-i18n="navAbout">About</span></a>
+          <a class="rounded-lg px-3 py-1.5 text-sm text-zinc-400 transition hover:bg-white/5 hover:text-white" href="#contact"><span data-i18n="navContact">Contact</span></a>
         </div>
         <div class="hidden items-center gap-2 rounded-full border border-emerald-400/15 bg-emerald-400/5 px-3 py-1.5 text-xs font-medium text-emerald-300 sm:flex">
           <span class="relative flex h-2 w-2"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span><span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span></span>
-          <span id="status-text">Building new things</span>
+          <span id="status-text"><span data-i18n="status">Building new things</span></span>
         </div>
-        <div class="flex items-center gap-1"><a href="https://github.com/oclunny" target="_blank" rel="noreferrer" class="hidden items-center gap-1.5 rounded-lg border border-white/10 px-2.5 py-1.5 text-xs font-semibold text-zinc-300 transition hover:border-white/20 hover:bg-white/10 hover:text-white sm:inline-flex" aria-label="Go to Miguel Ângelo's GitHub profile"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="h-3.5 w-3.5 shrink-0"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.01.44-2.43-.85-2.43-.85-.33-.84-.81-1.06-.81-1.06-.66-.45.05-.44.05-.44.73.05 1.12.75 1.12.75.65 1.11 1.7.79 2.11.6.07-.47.25-.79.46-.97-1.61-.18-3.31-.81-3.31-3.59 0-.79.28-1.44.75-1.95-.08-.18-.33-.92.07-1.92 0 0 .61-.2 2 .75A6.9 6.9 0 0 1 8 3.87c.61 0 1.23.08 1.8.24 1.38-.94 1.99-.75 1.99-.75.4 1 .15 1.74.07 1.92.47.51.75 1.16.75 1.95 0 2.79-1.7 3.4-3.32 3.58.26.23.49.67.49 1.35v2c0 .21.14.46.55.38A8 8 0 0 0 8 0Z"/></svg><span>GitHub</span></a><button id="language-toggle" class="rounded-lg border border-white/10 px-2.5 py-1.5 text-xs font-semibold text-zinc-300 transition hover:bg-white/10 hover:text-white" aria-label="Switch language">PT</button><button id="menu-button" class="rounded-lg p-2 text-zinc-300 lg:hidden" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu" class="h-5 w-5"></i></button></div>
+        <div class="flex items-center gap-1"><a href="https://github.com/oclunny" target="_blank" rel="noreferrer" class="hidden items-center gap-1.5 rounded-lg border border-white/10 px-2.5 py-1.5 text-xs font-semibold text-zinc-300 transition hover:border-white/20 hover:bg-white/10 hover:text-white sm:inline-flex" aria-label="Go to Miguel Ângelo’s GitHub profile" data-i18n-label="githubLabel"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="h-3.5 w-3.5 shrink-0"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.01.44-2.43-.85-2.43-.85-.33-.84-.81-1.06-.81-1.06-.66-.45.05-.44.05-.44.73.05 1.12.75 1.12.75.65 1.11 1.7.79 2.11.6.07-.47.25-.79.46-.97-1.61-.18-3.31-.81-3.31-3.59 0-.79.28-1.44.75-1.95-.08-.18-.33-.92.07-1.92 0 0 .61-.2 2 .75A6.9 6.9 0 0 1 8 3.87c.61 0 1.23.08 1.8.24 1.38-.94 1.99-.75 1.99-.75.4 1 .15 1.74.07 1.92.47.51.75 1.16.75 1.95 0 2.79-1.7 3.4-3.32 3.58.26.23.49.67.49 1.35v2c0 .21.14.46.55.38A8 8 0 0 0 8 0Z"/></svg><span>GitHub</span></a><button id="language-toggle" class="rounded-lg border border-white/10 px-2.5 py-1.5 text-xs font-semibold text-zinc-300 transition hover:bg-white/10 hover:text-white" aria-label="Mudar para português" lang="pt-PT">PT</button><button id="menu-button" class="rounded-lg p-2 text-zinc-300 lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><i data-lucide="menu" class="h-5 w-5"></i></button></div>
       </nav>
       <div id="mobile-menu" class="mx-auto mt-2 hidden max-w-6xl rounded-2xl border border-white/10 bg-zinc-950/95 p-2 backdrop-blur-xl lg:hidden">
-        <a class="block rounded-xl px-4 py-3 text-sm text-zinc-300 hover:bg-white/5" href="#projects">Projects</a>
-        <a class="block rounded-xl px-4 py-3 text-sm text-zinc-300 hover:bg-white/5" href="#stack">Stack</a>
-        <a class="block rounded-xl px-4 py-3 text-sm text-zinc-300 hover:bg-white/5" href="#about">About</a>
-        <a class="block rounded-xl px-4 py-3 text-sm text-zinc-300 hover:bg-white/5" href="#contact">Contact</a>
-        <a class="mt-1 flex items-center gap-2.5 rounded-xl px-4 py-3 text-sm text-zinc-300 hover:bg-white/5" href="https://github.com/oclunny" target="_blank" rel="noreferrer">
-          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="h-4 w-4 shrink-0 text-zinc-300">
-            <path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.01.44-2.43-.85-2.43-.85-.33-.84-.81-1.06-.81-1.06-.66-.45.05-.44.05-.44.73.05 1.12.75 1.12.75.65 1.11 1.7.79 2.11.6.07-.47.25-.79.46-.97-1.61-.18-3.31-.81-3.31-3.59 0-.79.28-1.44.75-1.95-.08-.18-.33-.92.07-1.92 0 0 .61-.2 2 .75A6.9 6.9 0 0 1 8 3.87c.61 0 1.23.08 1.8.24 1.38-.94 1.99-.75 1.99-.75.4 1 .15 1.74.07 1.92.47.51.75 1.16.75 1.95 0 2.79-1.7 3.4-3.32 3.58.26.23.49.67.49 1.35v2c0 .21.14.46.55.38A8 8 0 0 0 8 0Z"/>
-          </svg>
-          <span id="mobile-github-text">GitHub profile</span>
-        </a>
+        <a class="block rounded-xl px-4 py-3 text-sm text-zinc-300 hover:bg-white/5" href="#projects"><span data-i18n="navProjects">Projects</span></a><a class="block rounded-xl px-4 py-3 text-sm text-zinc-300 hover:bg-white/5" href="#stack"><span data-i18n="navStack">Stack</span></a><a class="block rounded-xl px-4 py-3 text-sm text-zinc-300 hover:bg-white/5" href="#about"><span data-i18n="navAbout">About</span></a><a class="block rounded-xl px-4 py-3 text-sm text-zinc-300 hover:bg-white/5" href="#contact"><span data-i18n="navContact">Contact</span></a><a class="mt-1 flex items-center gap-2 rounded-xl px-4 py-3 text-sm text-zinc-300 hover:bg-white/5" href="https://github.com/oclunny" target="_blank" rel="noreferrer"><i data-lucide="github" class="h-4 w-4"></i><span data-i18n="mobileGithub">GitHub profile</span></a>
       </div>
     </header>
 
     <main id="home">
       <section class="mx-auto max-w-6xl px-5 pb-20 pt-16 sm:px-6 sm:pb-24 sm:pt-32 lg:pb-32">
         <div class="max-w-4xl">
-          <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.035] px-3 py-1.5 text-xs font-medium text-zinc-400"><span class="text-zinc-200">✦</span> Developer · Linux enthusiast · creative builder</div>
-          <h1 class="max-w-4xl text-4xl font-semibold leading-[1.05] tracking-[-0.05em] text-zinc-100 sm:text-7xl lg:text-[92px] sm:leading-[0.98] sm:tracking-[-0.065em]">I build things, break limits, and <span class="text-zinc-500">keep learning.</span></h1>
-          <p class="mt-6 max-w-2xl text-base leading-7 text-zinc-400 sm:mt-8 sm:text-lg">I’m Miguel Ângelo a developer who enjoys creative coding, automation, games, and open source. From Electron apps to game systems and Linux tooling, I turn curious ideas into working projects.</p>
+          <h1 class="max-w-4xl text-4xl font-semibold leading-[1.05] tracking-[-0.05em] text-zinc-100 sm:text-7xl lg:text-[92px] sm:leading-[0.98] sm:tracking-[-0.065em]"><span data-i18n="heroStart">Building software</span> <span class="text-zinc-400"><span data-i18n="heroEnd">with purpose.</span></span></h1>
+          <p class="mt-6 max-w-2xl text-base leading-7 text-zinc-400 sm:mt-8 sm:text-lg"><span data-i18n="bio">I’m Miguel Ângelo, also known as clunny. I’m an independent developer focused on desktop software, Rust, Linux, and interface design. I build personal projects to explore how software can feel more personal, useful, and intuitive.</span></p>
           <div class="mt-8 flex flex-wrap items-center gap-3 sm:mt-9">
-            <a href="#projects" class="group inline-flex items-center gap-2 rounded-xl bg-zinc-100 px-5 py-3 text-sm font-semibold text-zinc-950 transition hover:bg-white hover:shadow-[0_0_30px_rgba(255,255,255,.2)]">View projects <i data-lucide="arrow-down-right" class="h-4 w-4 transition group-hover:translate-x-0.5 group-hover:translate-y-0.5"></i></a>
-            <button id="copy-email" class="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-5 py-3 text-sm font-medium text-zinc-200 transition hover:border-white/20 hover:bg-white/[0.07]"><i data-lucide="copy" class="h-4 w-4"></i><span>Copy email</span></button>
+            <a href="#projects" class="group inline-flex items-center gap-2 rounded-xl bg-zinc-100 px-5 py-3 text-sm font-semibold text-zinc-950 transition hover:bg-white hover:shadow-[0_0_30px_rgba(255,255,255,.2)]"><span data-i18n="viewProjects">View projects</span> <i data-lucide="arrow-down-right" class="h-4 w-4 transition group-hover:translate-x-0.5 group-hover:translate-y-0.5"></i></a>
+            <button id="copy-email" class="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-5 py-3 text-sm font-medium text-zinc-200 transition hover:border-white/20 hover:bg-white/[0.07]"><i data-lucide="copy" class="h-4 w-4"></i><span data-i18n="copy">Copy email</span></button>
             <span id="copy-feedback" class="hidden text-sm text-emerald-400" role="status">Copied to clipboard.</span>
           </div>
           <div class="mt-10 flex items-center gap-5 text-zinc-500 sm:mt-12">
             <a href="https://github.com/oclunny" target="_blank" rel="noreferrer" aria-label="GitHub" class="transition hover:text-white"><i data-lucide="github" class="h-5 w-5"></i></a>
             <a href="https://www.linkedin.com/in/miguel-costa-0059b13b9" target="_blank" rel="noreferrer" aria-label="LinkedIn" class="transition hover:text-white"><i data-lucide="linkedin" class="h-5 w-5"></i></a>
             <a href="https://www.instagram.com/clunn.y" target="_blank" rel="noreferrer" aria-label="Instagram" class="transition hover:text-white"><i data-lucide="instagram" class="h-5 w-5"></i></a>
-            <span class="h-px w-10 bg-white/10"></span><span class="text-sm">Scroll to explore</span>
+            <span class="h-px w-10 bg-white/10"></span><span class="text-sm"><span data-i18n="scroll">Scroll to explore</span></span>
           </div>
         </div>
       </section>
 
-      <section id="projects" class="mx-auto max-w-6xl scroll-mt-28 px-5 pb-20 sm:px-6 sm:pb-28">
-        <div class="mb-9 flex items-end justify-between gap-4"><div><p class="mb-2 text-xs font-semibold uppercase tracking-[.18em] text-zinc-500">Selected work</p><h2 class="text-3xl font-semibold tracking-[-.04em] sm:text-4xl">Featured projects.</h2></div><a class="hidden items-center gap-2 text-sm text-zinc-400 transition hover:text-white sm:inline-flex" href="#contact">See what’s next <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a></div>
-        <div class="grid gap-4 lg:grid-cols-2">
-          <!-- Card 01 -->
-          <article class="project-card group relative flex min-h-[320px] flex-col justify-between overflow-hidden rounded-3xl border border-white/10 bg-zinc-900/70 p-6 shadow-glow transition duration-300 hover:-translate-y-1 hover:border-violet-300/30 sm:min-h-[365px] sm:p-8 lg:col-span-2">
-            <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_86%_18%,rgba(59,130,246,.22)_0%,rgba(30,58,138,.12)_32%,transparent_66%)]"></div>
-            
-            <div class="relative z-10 flex h-full flex-col justify-between sm:max-w-md lg:max-w-xl">
-              <div>
-                <p class="text-sm text-violet-200">01 / Desktop application</p>
-                <h3 class="mt-3 text-3xl font-semibold tracking-[-.04em]">SENTINEL</h3>
-                <p class="mt-3 leading-6 text-zinc-400">A released Electron project, built as part of my exploration of desktop software and practical development.</p>
-              </div>
-              <div class="mt-6 sm:mt-0">
-                <div class="mb-5 flex flex-wrap gap-2"><span class="tag">Electron</span><span class="tag">HTML / CSS</span></div>
-                <div class="flex gap-4 text-sm"><a href="https://oclunny.github.io/sentinel-website/" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-white">Project site <i data-lucide="arrow-up-right" class="project-arrow h-4 w-4 transition"></i></a><a href="https://github.com/oclunny/sentinel-website" target="_blank" rel="noreferrer" class="text-zinc-400 hover:text-white">Source</a></div>
-              </div>
-            </div>
 
-            <div class="relative mt-6 flex h-44 w-full items-center justify-center rounded-2xl border border-blue-300/20 bg-zinc-950/90 p-4 shadow-2xl backdrop-blur-sm sm:absolute sm:bottom-8 sm:right-9 sm:mt-0 sm:h-52 sm:w-52 sm:rounded-[2rem]">
-              <img src="assets/sentinel-wifi-dashboard-logo.png" alt="SENTINEL WiFi Dashboard logo" class="h-full w-full object-contain transition duration-500 group-hover:scale-105" loading="lazy" />
+      <section id="projects" aria-labelledby="projects-title" class="mx-auto max-w-6xl scroll-mt-28 px-5 pb-20 sm:px-6 sm:pb-28">
+        <h2 id="projects-title" class="mb-8 text-3xl font-semibold tracking-[-.04em] sm:text-4xl"><span data-i18n="projectsTitle">Featured projects</span></h2>
+        <div class="grid gap-4 lg:grid-cols-[1.25fr_1fr]">
+          <article class="project-card flex min-w-0 flex-col overflow-hidden rounded-3xl border border-violet-300/20 bg-zinc-900/70 transition hover:border-violet-300/40">
+            <div class="flex flex-col justify-end gap-3 border-b border-violet-300/15 bg-gradient-to-br from-[#322346] to-[#17131e] px-6 pb-7 pt-14 sm:px-8 sm:pb-8 sm:pt-20">
+              <p class="text-sm text-violet-200"><span data-i18n="basaltCategory">Cross-platform desktop browser</span></p>
+              <h3 class="text-4xl font-semibold tracking-[-.06em] sm:text-6xl">Basalt Browser</h3>
+              <p class="text-base text-violet-200 sm:text-lg"><span data-i18n="basaltTagline">Browsing, made personal.</span></p>
+            </div>
+            <div class="flex flex-1 flex-col items-start gap-4 p-6 sm:p-8">
+              <p class="text-sm font-medium text-violet-200"><span data-i18n="development">In development</span> <span aria-hidden="true">·</span> <span data-i18n="basaltRelease">Coming 2027</span></p>
+              <p class="leading-7 text-zinc-300"><span data-i18n="basaltDescription">Basalt is a modern, customizable browser for Windows and Linux. It brings thoughtful design and personalization to everyday browsing.</span></p>
+              <ul class="flex flex-wrap gap-2"><li class="tag">Electron</li><li class="tag">JavaScript</li><li class="tag">Node.js</li><li class="tag"><span data-i18n="webTech">Web technologies</span></li></ul>
+              <a href="https://basalt-browser.app" target="_blank" rel="noreferrer" class="mt-auto inline-flex items-center gap-2 rounded-xl bg-violet-200 px-4 py-2.5 text-sm font-semibold text-violet-950 transition hover:bg-violet-100"><span data-i18n="basaltLink">Visit Basalt Browser</span> <i data-lucide="arrow-up-right" class="project-arrow h-4 w-4 transition" aria-hidden="true"></i></a>
             </div>
           </article>
-
-          <!-- Card 02 -->
-          <article class="project-card group relative flex min-h-[320px] flex-col justify-between overflow-hidden rounded-3xl border border-white/10 bg-zinc-900/70 p-6 transition duration-300 hover:-translate-y-1 hover:border-sky-300/30 sm:min-h-[360px] sm:p-8">
-            <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_78%_15%,rgba(56,189,248,.16)_0%,rgba(14,116,144,.1)_31%,transparent_63%)]"></div>
-            
-            <div class="relative z-10 flex h-full flex-col justify-between">
-              <div>
-                <p class="text-sm text-sky-200">02 / Linux customization</p>
-                <h3 class="mt-3 text-2xl font-semibold tracking-[-.04em]">Sober Roblox Fonts</h3>
-                <p class="mt-3 leading-6 text-zinc-400 sm:max-w-xs">Replace Roblox fonts in Sober with custom fonts using a lightweight asset overlay.</p>
-              </div>
-              <div class="mt-6 sm:mt-0">
-                <div class="mb-5 flex flex-wrap gap-2"><span class="tag">Shell</span><span class="tag">Linux</span><span class="tag">Assets</span></div>
-                <div class="flex gap-4 text-sm"><a href="https://github.com/oclunny/sober-roblox-fonts" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-white">View project <i data-lucide="arrow-up-right" class="project-arrow h-4 w-4 transition"></i></a><a href="https://github.com/oclunny/sober-roblox-fonts" target="_blank" rel="noreferrer" class="text-zinc-400 hover:text-white">Source</a></div>
-              </div>
+          <article class="project-card flex min-w-0 flex-col overflow-hidden rounded-3xl border border-white/10 bg-zinc-900/55 transition hover:border-white/20">
+            <div class="flex flex-col justify-end gap-3 border-b border-white/10 bg-[#211e1d] px-6 pb-7 pt-14 sm:px-8 sm:pb-8 sm:pt-20">
+              <p class="text-sm text-orange-100/80"><span data-i18n="inkCategory">Local-first desktop workspace</span></p>
+              <h3 class="text-4xl font-semibold tracking-[-.06em] sm:text-5xl">Inkstrata</h3>
+              <p class="text-base text-orange-100/80 sm:text-lg"><span data-i18n="inkTagline">A space for your thoughts.</span></p>
             </div>
-
-            <div class="relative mt-6 h-48 w-full overflow-hidden rounded-2xl border border-white/10 opacity-90 transition duration-500 group-hover:scale-105 sm:absolute sm:bottom-0 sm:right-0 sm:mt-0 sm:w-64 sm:rounded-none sm:rounded-tl-3xl sm:border-l sm:border-t sm:border-b-0 sm:border-r-0">
-              <img src="assets/sober-roblox-linux.png" alt="Sober running Roblox on Linux" class="h-full w-full object-cover object-left-top" loading="lazy" />
-              <div class="absolute inset-0 bg-gradient-to-t from-zinc-900 via-transparent to-transparent sm:block"></div>
-            </div>
-          </article>
-
-          <!-- Card 03 -->
-          <article class="project-card group relative flex min-h-[320px] flex-col justify-between overflow-hidden rounded-3xl border border-white/10 bg-zinc-900/70 p-6 transition duration-300 hover:-translate-y-1 hover:border-amber-200/30 sm:min-h-[360px] sm:p-8">
-            <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_82%_14%,rgba(251,191,36,.16)_0%,rgba(146,64,14,.1)_31%,transparent_62%)]"></div>
-            
-            <div class="relative z-10 flex h-full flex-col justify-between">
-              <div>
-                <p class="text-sm text-amber-100">03 / Game development</p>
-                <h3 class="mt-3 text-2xl font-semibold tracking-[-.04em]">Heartcastle</h3>
-                <p class="mt-3 leading-6 text-zinc-400 sm:max-w-xs">A completed game project one of the systems that shaped my interest in making interactive worlds.</p>
-              </div>
-              <div class="mt-6 sm:mt-0">
-                <div class="mb-5 flex flex-wrap gap-2"><span class="tag">RPG Maker MZ</span><span class="tag">Game Design</span></div>
-                <div class="flex gap-4 text-sm"><a href="https://github.com/oclunny" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-white">GitHub profile <i data-lucide="arrow-up-right" class="project-arrow h-4 w-4 transition"></i></a></div>
-              </div>
-            </div>
-
-            <div class="relative mt-6 flex h-44 w-full items-center justify-center rounded-2xl border border-amber-200/20 bg-zinc-950/90 p-4 shadow-2xl backdrop-blur-sm sm:absolute sm:bottom-0 sm:right-0 sm:mt-0 sm:h-56 sm:w-56 sm:rounded-none sm:rounded-tl-[2rem] sm:border-l sm:border-t sm:border-b-0 sm:border-r-0">
-              <img src="assets/heartcastle-logo.png" alt="Heartcastle game logo" class="h-full w-full object-contain transition duration-500 group-hover:scale-105" loading="lazy" />
-              <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent"></div>
+            <div class="flex flex-1 flex-col items-start gap-4 p-6 sm:p-8">
+              <p class="text-sm font-medium text-orange-100/80"><span data-i18n="development">In development</span> <span aria-hidden="true">·</span> <span data-i18n="inkPlatforms">Targeting Windows and Linux</span></p>
+              <p class="leading-7 text-zinc-300"><span data-i18n="inkDescription">I’m building Inkstrata in Rust as a lightweight, local-first workspace for notes, knowledge, and files. It builds on the ideas behind Folio, my earlier note-taking app written in Python and PySide6.</span></p>
+              <p class="text-sm leading-6 text-zinc-400"><span data-i18n="inkFocus">The goals are privacy, performance, personal knowledge organization, and a native desktop feel.</span></p>
+              <ul class="mt-auto flex flex-wrap gap-2"><li class="tag">Rust</li><li class="tag">Tauri</li><li class="tag">Svelte</li><li class="tag">TypeScript</li></ul>
             </div>
           </article>
         </div>
       </section>
 
-      <section id="stack" class="border-y border-white/[.08] bg-white/[.015] py-16 sm:py-24"><div class="mx-auto max-w-6xl px-5 sm:px-6"><div class="grid gap-8 md:grid-cols-[.8fr_1.2fr] md:gap-10"><div><p class="mb-2 text-xs font-semibold uppercase tracking-[.18em] text-zinc-500">My toolkit</p><h2 class="text-3xl font-semibold tracking-[-.04em]">The tools I use to build, automate, and explore.</h2></div><div class="flex content-start flex-wrap gap-2 sm:gap-2.5"><span class="pill">JavaScript</span><span class="pill">Python</span><span class="pill">Lua</span><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">Node.js</span><span class="pill">Electron</span><span class="pill">Flask</span><span class="pill">Bash</span><span class="pill">Git / GitHub</span><span class="pill">GitHub Actions</span><span class="pill">Linux</span><span class="pill">Neovim</span></div></div></div></section>
+      <section id="workshop" aria-labelledby="workshop-title" class="mx-auto max-w-6xl scroll-mt-28 px-5 pb-20 sm:px-6 sm:pb-28">
+        <h2 id="workshop-title" class="text-3xl font-semibold tracking-[-.04em] sm:text-4xl"><span data-i18n="workshopTitle">Linux Workshop</span></h2>
+        <p class="mb-7 mt-3 max-w-2xl leading-7 text-zinc-400"><span data-i18n="workshopIntro">Personal configurations, customization projects, and utilities from my time exploring Linux.</span></p>
+        <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <li>
+            <a href="https://github.com/oclunny/mint-rice-byclunny" target="_blank" rel="noreferrer" aria-labelledby="workshop-Mint" class="project-card block h-full rounded-2xl border border-amber-100/10 bg-amber-100/[.025] p-5 transition hover:border-amber-100/25 hover:bg-amber-100/[.05]">
+              <h3 id="workshop-Mint" class="flex items-start justify-between gap-3 font-semibold text-amber-100/90"><span data-i18n="workshopMint">Linux Mint Rice</span> <i data-lucide="arrow-up-right" class="project-arrow h-4 w-4 shrink-0 transition" aria-hidden="true"></i></h3>
+              <p class="mt-2 text-sm leading-6 text-zinc-400"><span data-i18n="workshopMintBody">A Linux Mint Cinnamon setup with Gruvbox-inspired colors, themes, icons, terminal settings, and automated installation.</span></p>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/oclunny/neofetch-forMint-byclunny" target="_blank" rel="noreferrer" aria-labelledby="workshop-Neofetch" class="project-card block h-full rounded-2xl border border-amber-100/10 bg-amber-100/[.025] p-5 transition hover:border-amber-100/25 hover:bg-amber-100/[.05]">
+              <h3 id="workshop-Neofetch" class="flex items-start justify-between gap-3 font-semibold text-amber-100/90"><span data-i18n="workshopNeofetch">Neofetch Configuration</span> <i data-lucide="arrow-up-right" class="project-arrow h-4 w-4 shrink-0 transition" aria-hidden="true"></i></h3>
+              <p class="mt-2 text-sm leading-6 text-zinc-400"><span data-i18n="workshopNeofetchBody">A minimal Neofetch configuration for Linux Mint and Gruvbox-inspired desktops.</span></p>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/oclunny/sober-roblox-cursors" target="_blank" rel="noreferrer" aria-labelledby="workshop-Cursors" class="project-card block h-full rounded-2xl border border-amber-100/10 bg-amber-100/[.025] p-5 transition hover:border-amber-100/25 hover:bg-amber-100/[.05]">
+              <h3 id="workshop-Cursors" class="flex items-start justify-between gap-3 font-semibold text-amber-100/90"><span data-i18n="workshopCursors">Sober Roblox Cursors</span> <i data-lucide="arrow-up-right" class="project-arrow h-4 w-4 shrink-0 transition" aria-hidden="true"></i></h3>
+              <p class="mt-2 text-sm leading-6 text-zinc-400"><span data-i18n="workshopCursorsBody">Custom cursors for Roblox running through Sober on Linux.</span></p>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/oclunny/sober-roblox-fonts" target="_blank" rel="noreferrer" aria-labelledby="workshop-Fonts" class="project-card block h-full rounded-2xl border border-amber-100/10 bg-amber-100/[.025] p-5 transition hover:border-amber-100/25 hover:bg-amber-100/[.05]">
+              <h3 id="workshop-Fonts" class="flex items-start justify-between gap-3 font-semibold text-amber-100/90"><span data-i18n="workshopFonts">Sober Roblox Fonts</span> <i data-lucide="arrow-up-right" class="project-arrow h-4 w-4 shrink-0 transition" aria-hidden="true"></i></h3>
+              <p class="mt-2 text-sm leading-6 text-zinc-400"><span data-i18n="workshopFontsBody">Lightweight overlays for using custom fonts in Roblox through Sober.</span></p>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/oclunny/panorama-icons-byclunny" target="_blank" rel="noreferrer" aria-labelledby="workshop-Icons" class="project-card block h-full rounded-2xl border border-amber-100/10 bg-amber-100/[.025] p-5 transition hover:border-amber-100/25 hover:bg-amber-100/[.05]">
+              <h3 id="workshop-Icons" class="flex items-start justify-between gap-3 font-semibold text-amber-100/90"><span data-i18n="workshopIcons">Panorama Icons</span> <i data-lucide="arrow-up-right" class="project-arrow h-4 w-4 shrink-0 transition" aria-hidden="true"></i></h3>
+              <p class="mt-2 text-sm leading-6 text-zinc-400"><span data-i18n="workshopIconsBody">A personal icon customization project for Linux.</span></p>
+            </a>
+          </li>
+        </ul>
+      </section>
 
-      <section id="about" class="mx-auto max-w-6xl scroll-mt-28 px-5 py-20 sm:px-6 sm:py-28"><div class="grid gap-6 rounded-3xl border border-white/10 bg-zinc-900/55 p-6 sm:gap-8 sm:p-10 md:grid-cols-[1.15fr_.85fr]"><div><p class="mb-3 text-xs font-semibold uppercase tracking-[.18em] text-zinc-500">A little about me</p><h2 class="max-w-xl text-3xl font-semibold leading-tight tracking-[-.04em] sm:text-4xl">Always learning. Always building something better.</h2></div><div class="text-base leading-7 text-zinc-400">I’m Miguel Ângelo, a developer and Linux enthusiast with a focus on creative coding, automation, open source, and game systems. I’m currently learning cybersecurity and Japanese, while exploring new ideas across the Linux ecosystem.</div></div></section>
+      <section id="stack" aria-labelledby="stack-title" class="scroll-mt-28 border-y border-white/[.08] bg-white/[.015] py-16 sm:py-24">
+        <div class="mx-auto grid max-w-6xl gap-8 px-5 sm:px-6 md:grid-cols-[.65fr_1.35fr] md:gap-10">
+          <h2 id="stack-title" class="text-3xl font-semibold tracking-[-.04em] sm:text-4xl"><span data-i18n="stackTitle">Technical stack</span></h2>
+          <div class="grid gap-6 sm:grid-cols-2">
+            <div>
+              <h3 class="mb-3 text-sm font-semibold text-zinc-300"><span data-i18n="languages">Languages</span></h3>
+              <ul class="flex flex-wrap gap-2"><li class="pill">Rust</li><li class="pill">TypeScript</li><li class="pill">JavaScript</li><li class="pill">Python</li><li class="pill">Bash</li><li class="pill">PowerShell</li><li class="pill">HTML</li><li class="pill">CSS</li></ul>
+            </div>
+            <div>
+              <h3 class="mb-3 text-sm font-semibold text-zinc-300"><span data-i18n="frameworks">Frameworks and runtimes</span></h3>
+              <ul class="flex flex-wrap gap-2"><li class="pill">Tauri</li><li class="pill">Svelte</li><li class="pill">Electron</li><li class="pill">Node.js</li><li class="pill">Vite</li></ul>
+            </div>
+            <div>
+              <h3 class="mb-3 text-sm font-semibold text-zinc-300"><span data-i18n="tools">Development tools</span></h3>
+              <ul class="flex flex-wrap gap-2"><li class="pill">Cargo</li><li class="pill">Git</li><li class="pill">GitHub</li><li class="pill">GitHub Actions</li><li class="pill">npm</li><li class="pill">Neovim</li></ul>
+            </div>
+            <div>
+              <h3 class="mb-3 text-sm font-semibold text-zinc-300"><span data-i18n="platforms">Platforms</span></h3>
+              <ul class="flex flex-wrap gap-2"><li class="pill">Linux</li><li class="pill">Windows</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
 
-      <section id="contact" class="mx-auto max-w-6xl scroll-mt-28 px-5 pb-14 sm:px-6"><div class="relative overflow-hidden rounded-3xl border border-white/10 bg-zinc-100 px-6 py-10 text-zinc-950 sm:px-12 sm:py-20"><div class="absolute -right-16 -top-24 h-72 w-72 rounded-full bg-violet-400/50 blur-3xl"></div><div class="relative max-w-2xl"><p class="mb-3 text-xs font-semibold uppercase tracking-[.18em] text-zinc-600">Want to say hello?</p><h2 class="text-3xl font-semibold leading-[1.05] tracking-[-0.05em] sm:text-6xl sm:leading-[1.02] sm:tracking-[-0.055em]">Let’s make something useful.</h2><p class="mt-4 max-w-lg leading-7 text-zinc-600 sm:mt-5">For questions, ideas, or anything worth sharing, send me an email.</p><a href="mailto:miguellomcostta@icloud.com" class="mt-6 inline-flex items-center gap-2 rounded-xl bg-zinc-950 px-5 py-3 text-sm font-semibold text-white transition hover:bg-zinc-800 sm:mt-8">miguellomcostta@icloud.com <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a></div></div>
+      <section id="about" class="mx-auto max-w-6xl scroll-mt-28 px-5 py-20 sm:px-6 sm:py-28"><div class="grid gap-6 rounded-3xl border border-white/10 bg-zinc-900/55 p-6 sm:gap-8 sm:p-10 md:grid-cols-[1.15fr_.85fr]"><div><p class="mb-3 text-xs font-semibold uppercase tracking-[.18em] text-zinc-500"><span data-i18n="aboutLabel">A little about me</span></p><h2 class="max-w-xl text-3xl font-semibold leading-tight tracking-[-.04em] sm:text-4xl"><span data-i18n="aboutTitle">I learn by building.</span></h2></div><div class="text-base leading-7 text-zinc-400"><span data-i18n="aboutBody">I started by experimenting with different kinds of programming. These days, I’m drawn to desktop applications and the design choices that make them easier to use. Linux and open-source software continue to shape my personal projects, from customization and automation to apps that put privacy and local data first. I’m learning Rust through Inkstrata and exploring what it takes to build a lightweight, cross-platform desktop app.</span></div></div></section>
+
+      <section id="contact" class="mx-auto max-w-6xl scroll-mt-28 px-5 pb-14 sm:px-6"><div class="relative overflow-hidden rounded-3xl border border-white/10 bg-zinc-100 px-6 py-10 text-zinc-950 sm:px-12 sm:py-20"><div class="absolute -right-16 -top-24 h-72 w-72 rounded-full bg-violet-400/50 blur-3xl"></div><div class="relative max-w-2xl"><p class="mb-3 text-xs font-semibold uppercase tracking-[.18em] text-zinc-600"><span data-i18n="contactLabel">Want to say hello?</span></p><h2 class="text-3xl font-semibold leading-[1.05] tracking-[-0.05em] sm:text-6xl sm:leading-[1.02] sm:tracking-[-0.055em]"><span data-i18n="contactTitle">Let’s make something useful.</span></h2><p class="mt-4 max-w-lg leading-7 text-zinc-600 sm:mt-5"><span data-i18n="contactBody">For questions, ideas, or anything worth sharing, send me an email.</span></p><a href="mailto:miguellomcostta@icloud.com" class="mt-6 inline-flex items-center gap-2 rounded-xl bg-zinc-950 px-5 py-3 text-sm font-semibold text-white [overflow-wrap:anywhere] transition hover:bg-zinc-800 sm:mt-8"><span>miguellomcostta@icloud.com</span> <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a></div></div>
       </section>
     </main>
-    <footer class="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-8 text-sm text-zinc-500 sm:flex-row sm:items-center sm:justify-between sm:px-6"><p>© <span id="year"></span> Miguel Ângelo. Built with intention.</p><p>Open source <span class="mx-2 text-zinc-700">/</span> Linux <span class="mx-2 text-zinc-700">/</span> Always learning</p></footer>
+    <footer class="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-8 text-sm text-zinc-500 sm:flex-row sm:items-center sm:justify-between sm:px-6"><p>© <span id="year"></span> Miguel Ângelo. <span data-i18n="footerCredit">Built with intention.</span></p><p><span data-i18n="footerOpen">Open source</span> <span class="mx-2 text-zinc-700">/</span> Linux <span class="mx-2 text-zinc-700">/</span> <span data-i18n="footerLearning">Always learning</span></p></footer>
     <style>.tag{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.06);border-radius:9999px;padding:.28rem .65rem;font-size:.72rem;color:#d4d4d8}.pill{border:1px solid rgba(255,255,255,.1);border-radius:.75rem;padding:.6rem .85rem;font-size:.85rem;color:#d4d4d8;transition:.2s}@media(min-width:640px){.pill{padding:.75rem 1rem;font-size:.9rem}}.pill:hover{border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.06);color:#fff}</style>
     <script>
-      lucide.createIcons();
+      window.lucide?.createIcons();
       document.getElementById('year').textContent = new Date().getFullYear();
-      const menuButton = document.getElementById('menu-button'); const mobileMenu = document.getElementById('mobile-menu');
-      menuButton.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); menuButton.setAttribute('aria-expanded', String(!mobileMenu.classList.contains('hidden'))); });
-      mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
-      const copyButton = document.getElementById('copy-email'); const feedback = document.getElementById('copy-feedback');
-      copyButton.addEventListener('click', async () => { try { await navigator.clipboard.writeText('miguellomcostta@icloud.com'); feedback.textContent = 'Copied to clipboard.'; } catch { feedback.textContent = 'Email: miguellomcostta@icloud.com'; } feedback.classList.remove('hidden'); setTimeout(() => feedback.classList.add('hidden'), 2500); });
-      const languageToggle = document.getElementById('language-toggle');
-      const translations = {
-        en: {
-          nav: ['Projects', 'Stack', 'About', 'Contact'], status: 'Building new things', badge: 'Developer · Linux enthusiast · creative builder',
-          hero: 'I build things, break limits, and <span class="text-zinc-500">keep learning.</span>', bio: 'I’m Miguel Ângelo — a developer who enjoys creative coding, automation, games, and open source. From Electron apps to game systems and Linux tooling, I turn curious ideas into working projects.',
-          projectsLabel: 'Selected work', projectsTitle: 'Featured projects.', stackLabel: 'My toolkit', stackTitle: 'The tools I use to build, automate, and explore.', aboutLabel: 'A little about me', aboutTitle: 'Always learning. Always building something better.', about: 'I’m Miguel, a developer and Linux enthusiast with a focus on creative coding, automation, open source, and game systems. I’m currently learning cybersecurity and Japanese, while exploring new ideas across the Linux ecosystem.',
-          contactLabel: 'Want to say hello?', contactTitle: 'Let’s make something useful.', contact: 'For questions, ideas, or anything worth sharing, send me an email.', footer: 'Open source <span class="mx-2 text-zinc-700">/</span> Linux <span class="mx-2 text-zinc-700">/</span> Always learning', copy: 'Copy email', cta: 'View projects', scroll: 'Scroll to explore',
-          projectLabels: ['01 / Desktop application', '02 / Linux customization', '03 / Game development'], projectDescriptions: ['A released Electron project, built as part of my exploration of desktop software and practical development.', 'Replace Roblox fonts in Sober with custom fonts using a lightweight asset overlay.', 'A completed game project — one of the systems that shaped my interest in making interactive worlds.']
-        },
-        pt: {
-          nav: ['Projetos', 'Tecnologias', 'Sobre mim', 'Contacto'], status: 'A criar coisas novas', badge: 'Programador · entusiasta de Linux · criador',
-          hero: 'Construo coisas, ultrapasso limites e <span class="text-zinc-500">continuo a aprender.</span>', bio: 'Sou o Miguel Ângelo — um programador que gosta de programação criativa, automação, jogos e open source. De aplicações Electron a sistemas de jogos e ferramentas Linux, transformo ideias curiosas em projetos reais.',
-          projectsLabel: 'Trabalho selecionado', projectsTitle: 'Projetos em destaque.', stackLabel: 'O meu kit de ferramentas', stackTitle: 'As ferramentas que uso para criar, automatizar e explorar.', aboutLabel: 'Um pouco sobre mim', aboutTitle: 'Sempre a aprender. Sempre a construir algo melhor.', about: 'Sou o Miguel, programador e entusiasta de Linux, com foco em programação criativa, automação, open source e sistemas de jogos. Estou atualmente a aprender cibersegurança e japonês, enquanto exploro novas ideias no ecossistema Linux.',
-          contactLabel: 'Queres dizer olá?', contactTitle: 'Vamos criar algo útil.', contact: 'Para perguntas, ideias ou algo que valha a pena partilhar, envia-me um email.', footer: 'Open source <span class="mx-2 text-zinc-700">/</span> Linux <span class="mx-2 text-zinc-700">/</span> Sempre a aprender', copy: 'Copiar email', cta: 'Ver projetos', scroll: 'Desliza para explorar',
-          projectLabels: ['01 / Aplicação de desktop', '02 / Personalização Linux', '03 / Desenvolvimento de jogos'], projectDescriptions: ['Um projeto Electron lançado, criado durante a minha exploração de software de desktop e desenvolvimento prático.', 'Substitui as fontes do Roblox no Sober por fontes personalizadas através de um overlay de recursos leve.', 'Um projeto de jogo concluído — um dos sistemas que alimentou o meu interesse em criar mundos interativos.']
-        }
-      };
-      let locale = 'en';
-      const setText = (selector, value, html = false) => { const el = document.querySelector(selector); if (el) html ? el.innerHTML = value : el.textContent = value; };
-      function applyLanguage(nextLocale) {
-        locale = nextLocale; const t = translations[locale]; document.documentElement.lang = locale === 'pt' ? 'pt-PT' : 'en'; document.title = locale === 'pt' ? 'Miguel Ângelo — Programador' : 'Miguel Ângelo — Developer';
-        
-        document.querySelectorAll('nav a').forEach((link, i) => { if (i > 0 && i < 5) link.textContent = t.nav[i - 1]; });
-        
-        const mobileLinks = document.querySelectorAll('#mobile-menu a');
-        for (let i = 0; i < 4; i++) {
-          if (mobileLinks[i]) mobileLinks[i].textContent = t.nav[i];
-        }
-        
-        setText('#mobile-github-text', locale === 'pt' ? 'Perfil do GitHub' : 'GitHub profile');
 
-        setText('#status-text', t.status); 
-        setText('main > section:nth-of-type(1) .inline-flex', t.badge); 
-        setText('main > section:nth-of-type(1) h1', t.hero, true); 
-        setText('main > section:nth-of-type(1) h1 + p', t.bio);
-        setText('#copy-email span', t.copy); 
-        setText('main > section:nth-of-type(1) a[href="#projects"]', t.cta); 
-        setText('main > section:nth-of-type(1) .text-sm:last-child', t.scroll);
-        setText('#projects .text-xs', t.projectsLabel); 
-        setText('#projects h2', t.projectsTitle); 
-        setText('#stack .text-xs', t.stackLabel); 
-        setText('#stack h2', t.stackTitle); 
-        setText('#about .text-xs', t.aboutLabel); 
-        setText('#about h2', t.aboutTitle); 
-        setText('#about .text-base', t.about);
-        setText('#contact .text-xs', t.contactLabel); 
-        setText('#contact h2', t.contactTitle); 
-        setText('#contact .text-zinc-600:not(.text-xs)', t.contact); 
-        setText('footer p:last-child', t.footer, true);
-        
-        document.querySelectorAll('#projects article').forEach((card, i) => { 
-          setText(`#projects article:nth-of-type(${i + 1}) .text-sm`, t.projectLabels[i]); 
-          setText(`#projects article:nth-of-type(${i + 1}) h3 + p`, t.projectDescriptions[i]); 
-        });
-        
-        languageToggle.textContent = locale === 'pt' ? 'EN' : 'PT'; 
-        languageToggle.setAttribute('aria-label', locale === 'pt' ? 'Mudar para inglês' : 'Mudar para português');
+      const portuguese = {
+        "heroStart": "Crio software",
+        "heroEnd": "com propósito.",
+        "bio": "Sou o Miguel Ângelo, também conhecido como clunny. Sou programador independente e dedico-me a aplicações de desktop, Rust, Linux e design de interfaces. Crio projetos para explorar como o software pode ser mais pessoal, útil e intuitivo.",
+        "navProjects": "Projetos",
+        "navStack": "Tecnologias",
+        "navAbout": "Sobre mim",
+        "navContact": "Contacto",
+        "mobileGithub": "Perfil no GitHub",
+        "status": "A desenvolver novos projetos",
+        "viewProjects": "Ver projetos",
+        "copy": "Copiar email",
+        "scroll": "Desliza para explorar",
+        "aboutLabel": "Um pouco sobre mim",
+        "aboutTitle": "Aprendo ao criar.",
+        "contactLabel": "Queres dizer olá?",
+        "contactTitle": "Vamos criar algo útil.",
+        "contactBody": "Se tiveres perguntas, ideias ou algo que queiras partilhar, envia-me um email.",
+        "footerCredit": "Feito com cuidado.",
+        "footerOpen": "Código aberto",
+        "footerLearning": "Sempre a aprender",
+        "aboutBody": "Comecei por experimentar várias áreas da programação. Hoje, dedico-me a aplicações de desktop e à forma como o design pode torná-las mais simples de usar. O Linux e o software de código aberto continuam a inspirar os meus projetos pessoais, das configurações e da automação às aplicações que dão prioridade à privacidade e ao armazenamento local. Estou a aprender Rust com o Inkstrata, onde exploro o que implica criar uma aplicação de desktop leve e multiplataforma.",
+        "projectsTitle": "Projetos em destaque",
+        "basaltCategory": "Navegador de desktop multiplataforma",
+        "basaltTagline": "Navega à tua maneira.",
+        "development": "Em desenvolvimento",
+        "basaltRelease": "Previsto para 2027",
+        "basaltDescription": "O Basalt é um navegador moderno e personalizável para Windows e Linux. Combina um design cuidado com opções para adaptares a navegação ao teu dia a dia.",
+        "webTech": "Tecnologias web",
+        "basaltLink": "Visitar o site do Basalt Browser",
+        "inkCategory": "Espaço de trabalho local-first para desktop",
+        "inkTagline": "Um espaço para as tuas ideias.",
+        "inkPlatforms": "Plataformas previstas: Windows e Linux",
+        "inkDescription": "Estou a desenvolver o Inkstrata em Rust como um espaço de trabalho leve, com prioridade ao armazenamento local, para notas, conhecimento e ficheiros. O projeto dá continuidade às ideias do Folio, a minha anterior aplicação de notas, escrita em Python e PySide6.",
+        "inkFocus": "Quero dar prioridade à privacidade e ao desempenho, facilitar a organização do conhecimento pessoal e criar uma experiência integrada no ambiente de trabalho.",
+        "workshopTitle": "Oficina Linux",
+        "workshopIntro": "Configurações pessoais, projetos de personalização e utilitários que criei ao explorar o Linux.",
+        "workshopMint": "Linux Mint Rice",
+        "workshopMintBody": "Configuração do Linux Mint Cinnamon com cores inspiradas no Gruvbox, temas, ícones, definições do terminal e instalação automatizada.",
+        "workshopNeofetch": "Configuração do Neofetch",
+        "workshopNeofetchBody": "Configuração minimalista do Neofetch para Linux Mint e ambientes de trabalho inspirados no Gruvbox.",
+        "workshopCursors": "Cursores do Roblox para Sober",
+        "workshopCursorsBody": "Cursores personalizados para usar o Roblox através do Sober no Linux.",
+        "workshopFonts": "Tipos de letra do Roblox para Sober",
+        "workshopFontsBody": "Sobreposições leves para usar tipos de letra personalizados no Roblox através do Sober.",
+        "workshopIcons": "Ícones Panorama",
+        "workshopIconsBody": "Um projeto pessoal de personalização de ícones para Linux.",
+        "stackTitle": "Tecnologias",
+        "languages": "Linguagens",
+        "frameworks": "Frameworks e ambientes de execução",
+        "tools": "Ferramentas de desenvolvimento",
+        "platforms": "Plataformas",
+        "mainNav": "Navegação principal",
+        "homeLink": "Página inicial de Miguel Ângelo",
+        "githubLabel": "Ir para o perfil de Miguel Ângelo no GitHub",
+        "title": "Miguel Ângelo — Programador independente",
+        "description": "Miguel Ângelo (clunny), programador independente que explora aplicações de desktop, Rust, Linux e software local-first.",
+        "openMenu": "Abrir menu",
+        "closeMenu": "Fechar menu",
+        "copied": "Copiado para a área de transferência.",
+        "copyFallback": "Email"
+      };
+      const menuButton = document.getElementById('menu-button');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const languageToggle = document.getElementById('language-toggle');
+      const copyButton = document.getElementById('copy-email');
+      const feedback = document.getElementById('copy-feedback');
+      const description = document.querySelector('meta[name="description"]');
+      const englishTitle = document.title;
+      const englishDescription = description.content;
+      const translatedText = [...document.querySelectorAll('[data-i18n]')]
+        .map(element => ({ element, english: element.textContent }));
+      const translatedLabels = [...document.querySelectorAll('[data-i18n-label]')]
+        .map(element => ({ element, english: element.getAttribute('aria-label') }));
+
+      let isPortuguese = false;
+      let menuOpen = false;
+      let copied = false;
+      let feedbackTimer;
+      const email = document.querySelector('#contact a[href^="mailto:"]').textContent.trim();
+
+      function setMenu(open) {
+        menuOpen = open;
+        mobileMenu.classList.toggle('hidden', !open);
+        menuButton.setAttribute('aria-expanded', String(open));
+        menuButton.setAttribute('aria-label', isPortuguese
+          ? portuguese[open ? 'closeMenu' : 'openMenu']
+          : open ? 'Close menu' : 'Open menu');
       }
-      languageToggle.addEventListener('click', () => applyLanguage(locale === 'en' ? 'pt' : 'en'));
+
+      function updateCopyFeedback() {
+        feedback.textContent = copied
+          ? (isPortuguese ? portuguese.copied : 'Copied to clipboard.')
+          : (isPortuguese ? portuguese.copyFallback : 'Email') + ': ' + email;
+      }
+
+      function applyLanguage() {
+        document.documentElement.lang = isPortuguese ? 'pt-PT' : 'en';
+        document.title = isPortuguese ? portuguese.title : englishTitle;
+        description.content = isPortuguese ? portuguese.description : englishDescription;
+        translatedText.forEach(({ element, english }) => {
+          element.textContent = isPortuguese ? portuguese[element.dataset.i18n] : english;
+        });
+        translatedLabels.forEach(({ element, english }) => {
+          element.setAttribute('aria-label', isPortuguese ? portuguese[element.dataset.i18nLabel] : english);
+        });
+        languageToggle.textContent = isPortuguese ? 'EN' : 'PT';
+        languageToggle.lang = isPortuguese ? 'en' : 'pt-PT';
+        languageToggle.setAttribute('aria-label', isPortuguese ? 'Switch to English' : 'Mudar para português');
+        setMenu(menuOpen);
+        if (!feedback.classList.contains('hidden')) updateCopyFeedback();
+      }
+
+      menuButton.addEventListener('click', () => setMenu(!menuOpen));
+      mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+      languageToggle.addEventListener('click', () => {
+        isPortuguese = !isPortuguese;
+        applyLanguage();
+      });
+      copyButton.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(email);
+          copied = true;
+        } catch {
+          copied = false;
+        }
+        updateCopyFeedback();
+        feedback.classList.remove('hidden');
+        clearTimeout(feedbackTimer);
+        feedbackTimer = setTimeout(() => feedback.classList.add('hidden'), 2500);
+      });
     </script>
   </body>
 </html>
